@@ -1,0 +1,233 @@
+student_id,name,gender,age,study_hours,attendance_pct,exam_score,grade,enrollment_date
+1,Maryam Ahmed,male,17,5.9,97,,A,7-Apr-2023
+2,Ethan Malik,F,25,6.5 hrs,91,88,B,25-Jun-2023
+3,John Raza,F,18,6.5,74,93,C,27-Nov-2024
+4,Hiba Malik,F,,7.9,95,94,C,6-Jun-2024
+5,Omar Chaudhry,M,21,4.9 hrs,86,80,F,8-Nov-2024
+6,Sana Sheikh,,17,2.5 hrs,53,60,B,21-Aug-2024
+7,Maryam Brown,F,19,6.0 hrs,77,77,F,16-Feb-2023
+8,Ayesha Smith,M,19,3.1,69,76,A,22-Dec-2023
+9,Lucas Farooq,female,25,0.9 hrs,,60,F,25-Mar-2023
+10,Maryam Butt,male,25,4.3,73,75,A,12-May-2023
+11,Sara Malik,M,18,7.8,48,83,C,17-Oct-2024
+12,Omar Farooq,F,25,3.2,63,65,B,3-Jun-2023
+13,Hiba Iqbal,,20,5.7 hrs,44,79,B,9-Nov-2024
+14,Omar Iqbal,m,19,1.9 hrs,66,51,D,14-Aug-2023
+15,Lucas Chaudhry,M,18,2.0 hrs,68,54,A,15-Sep-2023
+16,Sara Chaudhry,Female,25,1.3 hrs,53,60,A,13-May-2024
+17,Zara Raza,Female,25,2.4,77,56,A,19-Aug-2023
+18,Sara Iqbal,M,18,5.4 hrs,47,72,A,20-Feb-2024
+19,Lucas Ali,female,25,1.9 hrs,82,63,A,1-Aug-2023
+20,John Iqbal,female,20,7.0,63,83,C,20-Nov-2023
+21,Lucas Taylor,male,25,2.1,87,62,C,7-Nov-2024
+22,Fatima Brown,M,21,5.1,,74,C,6-Dec-2024
+23,Ethan Wilson,male,23,4.4,77,,C,26-Jan-2024
+24,Omar Chaudhry,f,20,7.8,99,100,B,14-Jan-2023
+25,Adam Farooq,Female,22,2.1,46,45,B,27-Aug-2024
+26,Zara Taylor,f,20,2.6,89,73,F,11-Jan-2023
+27,Noor Smith,female,,5.8 hrs,78,75,B,9-Jan-2024
+28,Ali Iqbal,Female,25,2.9 hrs,82,72,A,24-May-2024
+29,Lucas Raza,male,22,1.5,64,65,C,13-Sep-2023
+30,Zara Butt,female,20,3.7 hrs,53,70,B,22-Feb-2024
+31,Fatima Chaudhry,Female,22,5.4 hrs,52,64,F,28-Feb-2024
+32,Sophia Farooq,f,20,2.0,40,59,D,8-Mar-2024
+33,Sara Iqbal,male,20,6.4,75,94,F,27-Dec-2024
+34,Ethan Brown,F,19,6.0,57,78,C,15-Feb-2024
+35,Liam Butt,male,22,1.2 hrs,49,42,F,15-Jul-2023
+36,Omar Taylor,Male,23,6.9,64,93,D,28-Jul-2023
+37,Mia Malik,,21,2.7,65,70,F,18-Jan-2024
+38,Hiba Ali,m,17,1.5 hrs,60,52,D,9-Jul-2024
+39,John Brown,female,17,1.8 hrs,,54,A,20-Mar-2023
+40,Bilal Brown,F,18,6.1 hrs,78,88,B,10-Feb-2023
+41,Zara Ali,M,23,4.7,55,75,F,26-Feb-2023
+42,Olivia Iqbal,female,23,0.1 hrs,71,61,D,23-Mar-2024
+43,Emma Wilson,m,25,3.7,77,79,A,9-Aug-2023
+44,Sana Brown,female,23,1.5 hrs,91,60,C,18-Jan-2023
+45,John Malik,m,23,5.2 hrs,,79,B,10-Nov-2024
+46,Mia Iqbal,female,25,2.8 hrs,59,54,A,24-Sep-2023
+47,Omar Malik,F,24,7.8,58,,F,5-May-2023
+48,Sara Iqbal,m,21,0.8 hrs,58,50,A,9-Aug-2023
+49,John Raza,Male,24,1.2,100,76,D,20-Oct-2023
+50,Sana Iqbal,f,23,2.4,79,58,B,9-Nov-2023
+51,Emma Malik,f,19,3.6,,61,D,3-Nov-2023
+52,Noor Sheikh,male,20,7.3,,86,F,10-Aug-2023
+53,Usman Wilson,m,21,3.5,96,73,A,8-Nov-2023
+54,Sana Chaudhry,male,21,3.8,98,88,D,3-Aug-2024
+55,Sophia Jones,female,22,3.3 hrs,82,77,D,3-Jun-2024
+56,Hassan Ahmed,Male,23,5.3,,77,D,21-Aug-2023
+57,Omar Butt,m,25,1.0,78,63,A,18-Jul-2023
+58,Liam Taylor,male,18,4.0,72,70,D,8-Aug-2023
+59,Ahmed Malik,M,25,2.2,66,67,A,10-Dec-2024
+60,Hiba Ali,m,24,2.8,74,75,B,19-Jul-2023
+61,Sana Raza,f,17,3.1,92,66,B,17-Oct-2024
+62,Ayesha Taylor,Male,24,5.8 hrs,81,75,C,11-Oct-2024
+63,Maryam Ahmed,f,22,7.6,96,,A,8-Nov-2024
+64,Liam Wilson,M,18,3.5,,,C,12-Jul-2023
+65,Liam Iqbal,male,23,1.4,64,51,B,8-Aug-2024
+66,Usman Butt,F,17,5.4 hrs,68,87,D,23-May-2024
+67,Zara Malik,f,23,4.6,84,88,C,1-Oct-2023
+68,Daniel Wilson,Female,24,4.9 hrs,80,74,B,21-Feb-2023
+69,Zara Sheikh,male,,0.7 hrs,87,54,C,17-Sep-2024
+70,Emma Butt,female,24,6.4 hrs,44,85,D,28-Sep-2024
+71,John Sheikh,m,,2.9,56,68,A,22-Apr-2024
+72,Ali Ali,M,25,5.1 hrs,84,79,A,10-Aug-2023
+73,Ayesha Malik,f,25,4.7,96,74,D,9-Jan-2024
+74,Omar Brown,M,24,7.8 hrs,97,95,B,4-Aug-2023
+75,Lucas Malik,male,,6.3 hrs,93,84,B,11-Mar-2023
+76,Noor Taylor,male,19,0.9,,55,C,1-Mar-2024
+77,Sara Smith,m,23,3.6 hrs,77,71,A,24-Nov-2024
+78,Usman Chaudhry,f,17,3.4 hrs,85,64,F,5-Feb-2023
+79,Noor Ali,F,25,3.6,46,54,F,24-Apr-2024
+80,Usman Farooq,f,20,3.3 hrs,67,62,D,3-Feb-2023
+81,John Raza,male,18,4.5,75,78,D,28-Dec-2023
+82,Zara Ali,Female,21,1.2 hrs,94,71,C,19-Apr-2024
+83,Ethan Sheikh,F,,0.2 hrs,88,,B,19-Nov-2024
+84,John Smith,f,17,3.4 hrs,63,62,F,3-Jan-2023
+85,Emma Sheikh,f,17,3.9 hrs,57,67,A,10-Nov-2024
+86,Fatima Chaudhry,Male,,0.1 hrs,53,52,A,1-Aug-2024
+87,Emma Smith,female,23,0.6,42,45,C,19-Jul-2024
+88,Amna Chaudhry,female,23,1.4,69,66,A,8-Jul-2024
+89,Fatima Ahmed,Female,23,2.7 hrs,72,66,C,12-Dec-2023
+90,Liam Ahmed,male,19,6.1,51,78,F,25-Oct-2024
+91,Lucas Farooq,male,22,3.5 hrs,80,,F,3-May-2024
+92,Usman Khan,M,17,4.9,69,84,A,15-Oct-2023
+93,Hassan Ali,m,24,0.8,61,44,A,8-Dec-2024
+94,Usman Iqbal,F,25,3.1,83,76,A,11-Feb-2024
+95,Zara Butt,male,19,7.3 hrs,81,89,A,10-Sep-2024
+96,Maryam Sheikh,M,22,5.2 hrs,,71,C,25-Aug-2023
+97,Liam Smith,M,19,4.1,87,67,F,5-Oct-2024
+98,Bilal Smith,male,19,5.8 hrs,63,73,C,25-Dec-2024
+99,Liam Iqbal,m,20,7.2 hrs,83,100,C,25-Jul-2024
+100,Emma Taylor,F,20,0.4 hrs,63,43,A,10-Feb-2023
+101,Noor Brown,Female,25,6.5,,83,B,13-Feb-2024
+102,Liam Khan,female,22,6.3 hrs,58,78,D,15-Oct-2023
+103,John Khan,f,21,0.9 hrs,59,47,F,15-Feb-2023
+104,Mia Ali,Female,,5.7 hrs,40,65,A,17-Jun-2023
+105,Fatima Iqbal,Male,25,3.1 hrs,80,67,C,26-Feb-2024
+106,Liam Wilson,female,18,1.1 hrs,61,47,D,23-Aug-2023
+107,Bilal Ahmed,Female,,7.1 hrs,59,93,C,2-Nov-2023
+108,Zara Jones,M,17,6.4 hrs,65,89,B,16-Dec-2024
+109,Olivia Farooq,f,25,0.6,92,56,C,22-May-2024
+110,Usman Ali,m,23,0.3,62,49,A,3-Nov-2024
+111,Olivia Iqbal,m,19,0.3 hrs,89,55,A,20-Mar-2024
+112,Olivia Jones,female,24,3.2,55,53,F,13-Sep-2023
+113,Noor Sheikh,F,21,5.6,52,81,D,3-Nov-2024
+114,Lucas Jones,F,18,6.8,99,87,B,4-Apr-2023
+115,Liam Sheikh,female,,3.7,48,55,D,17-Jul-2024
+116,Hiba Ahmed,m,19,3.7,48,69,B,25-Mar-2024
+117,Fatima Farooq,F,17,1.3 hrs,85,71,C,28-Feb-2024
+118,Omar Chaudhry,M,25,4.0 hrs,100,73,F,11-Oct-2023
+119,Ali Ahmed,F,17,5.2,66,66,F,10-Nov-2024
+120,Mia Malik,Male,23,1.3 hrs,69,59,C,24-Jun-2024
+121,Bilal Sheikh,Female,22,3.7 hrs,55,56,F,14-Apr-2023
+122,Hassan Farooq,m,22,4.0 hrs,41,60,B,7-Oct-2024
+123,Sara Khan,m,21,2.3 hrs,46,63,D,12-Jan-2024
+124,Sara Ali,M,25,3.1 hrs,75,78,A,5-Feb-2024
+125,Olivia Sheikh,male,22,1.6,,50,D,17-Aug-2023
+126,Daniel Farooq,female,25,1.3,87,64,F,18-Aug-2024
+127,Mia Taylor,f,17,4.7,86,82,C,21-Oct-2023
+128,Adam Khan,f,24,1.2,42,53,D,11-Jul-2023
+129,Sophia Wilson,m,20,7.0,43,78,D,17-Jul-2024
+130,Emma Brown,F,25,4.9 hrs,55,67,C,25-May-2023
+131,Amna Wilson,F,24,2.3,74,73,B,10-Jan-2024
+132,Amna Ahmed,m,22,1.7,57,60,F,24-Oct-2023
+133,Liam Khan,M,25,3.3,46,53,B,14-Nov-2024
+134,Mia Chaudhry,F,20,5.2,45,64,A,6-Jul-2023
+135,Sara Taylor,F,23,7.0 hrs,76,96,D,21-Sep-2024
+136,Bilal Taylor,M,25,2.6,81,61,C,19-Nov-2023
+137,Emma Ali,M,23,3.2 hrs,48,,D,8-Aug-2024
+138,Hassan Butt,Female,17,0.5 hrs,59,54,C,23-Feb-2024
+139,Olivia Ali,male,20,3.6,63,68,F,26-Nov-2023
+140,Sana Malik,female,18,0.6,43,54,F,5-Mar-2024
+141,Fatima Brown,m,18,0.7,,53,F,2-Sep-2024
+142,Lucas Sheikh,Male,21,6.0,42,77,A,3-Aug-2023
+143,Zara Raza,f,19,3.0,68,74,F,5-Nov-2024
+144,Ayesha Smith,Female,25,6.7,59,86,D,27-Apr-2023
+145,Usman Jones,M,19,0.3,79,,B,3-Feb-2023
+146,Usman Ali,,17,3.5,88,65,C,8-Dec-2024
+147,Hiba Ali,Female,22,3.3 hrs,75,77,D,18-Aug-2023
+148,Olivia Chaudhry,f,23,3.3 hrs,51,61,C,28-Dec-2023
+149,Usman Farooq,male,17,3.1 hrs,61,72,A,18-Dec-2023
+150,Sara Butt,M,23,1.5,86,58,C,10-Jan-2023
+151,Omar Wilson,Female,18,5.6,65,79,D,15-Sep-2024
+152,Zara Butt,M,22,6.4,88,97,D,2-Oct-2023
+153,Adam Smith,f,17,2.4 hrs,54,65,C,9-Aug-2024
+154,Usman Smith,m,22,1.5,81,62,A,27-Nov-2023
+155,Sana Khan,M,23,5.7 hrs,72,71,F,16-Nov-2024
+156,Ali Khan,,25,4.2 hrs,,75,B,4-Feb-2023
+157,Liam Malik,f,25,0.6,69,64,A,21-Nov-2023
+158,John Raza,Male,23,5.6 hrs,94,92,A,17-Jan-2023
+159,Omar Farooq,F,24,7.2,42,,B,19-Mar-2024
+160,John Butt,f,19,5.4,64,69,A,17-Dec-2024
+161,Sara Ahmed,f,23,7.8 hrs,80,100,C,18-Jul-2024
+162,Emma Chaudhry,Female,23,5.7 hrs,49,79,D,11-Jun-2023
+163,John Khan,M,21,1.1 hrs,68,56,A,12-Sep-2023
+164,Daniel Ali,,22,3.3,86,80,F,17-Mar-2024
+165,Emma Smith,M,21,1.3 hrs,59,46,B,24-Nov-2024
+166,Daniel Ali,Male,20,7.6 hrs,79,99,D,27-Nov-2023
+167,Zara Jones,f,20,7.7 hrs,84,100,C,13-May-2024
+168,Olivia Ahmed,Male,20,7.6 hrs,85,99,A,27-Jul-2024
+169,Bilal Chaudhry,f,21,6.3 hrs,78,83,D,18-Jan-2024
+170,Amna Farooq,M,25,6.2,62,82,D,25-Jun-2024
+171,Ayesha Khan,Female,18,3.6 hrs,89,79,A,16-Feb-2024
+172,Sophia Farooq,male,18,2.8 hrs,90,71,D,24-Dec-2024
+173,Hassan Ahmed,Male,,6.8,83,97,F,6-Sep-2023
+174,Hassan Iqbal,f,23,5.0 hrs,82,70,B,15-Oct-2024
+175,Ahmed Khan,M,20,4.6,74,72,C,22-Aug-2024
+176,Daniel Raza,m,23,4.9,85,88,B,11-Feb-2023
+177,Zara Ahmed,f,19,3.3 hrs,64,65,B,18-Mar-2024
+178,Zara Smith,Male,19,6.9,71,92,F,21-Aug-2024
+179,Lucas Brown,male,23,0.7 hrs,88,51,C,6-Aug-2024
+180,Ethan Iqbal,female,18,4.3,88,79,A,24-Nov-2023
+181,Zara Taylor,M,17,3.5,89,68,C,28-Dec-2024
+182,Emma Ali,Male,19,4.6,78,73,C,19-May-2023
+183,Bilal Sheikh,male,23,5.6 hrs,49,79,D,16-Mar-2024
+184,Maryam Raza,M,23,3.2,84,69,C,19-Jan-2023
+185,Adam Brown,f,22,1.7 hrs,53,51,F,19-Mar-2024
+186,Hassan Farooq,m,,0.1,50,36,B,23-Mar-2024
+187,Emma Taylor,M,21,3.0,,63,B,14-Nov-2023
+188,Amna Ahmed,Female,17,4.2 hrs,40,69,D,23-Mar-2024
+189,John Malik,M,23,2.5,48,63,B,3-Sep-2023
+190,Daniel Chaudhry,male,19,7.4,68,79,A,19-Dec-2024
+191,Olivia Raza,M,22,2.0,86,71,C,7-Sep-2023
+192,Adam Raza,Female,21,4.0 hrs,71,63,A,12-Jun-2023
+193,Ahmed Taylor,m,23,7.6,41,71,A,26-Jul-2024
+194,Maryam Wilson,f,25,0.7,79,49,B,26-Mar-2024
+195,Ahmed Ali,Female,18,0.5 hrs,67,,B,4-Jan-2023
+196,Amna Khan,F,19,1.3 hrs,89,68,A,11-Jul-2024
+197,Fatima Ahmed,M,21,4.0,43,64,C,25-Feb-2023
+198,Liam Wilson,Male,,2.0 hrs,64,53,A,18-Dec-2024
+199,Liam Jones,F,20,6.6,47,85,F,2-Jul-2023
+200,Usman Taylor,M,21,4.4 hrs,52,73,B,15-Jun-2024
+201,Sana Sheikh,Female,20,1.2,41,45,A,11-Jan-2024
+202,Adam Wilson,Female,21,3.4,49,54,F,14-Dec-2024
+203,Usman Wilson,f,18,0.6,67,46,C,26-Jul-2024
+204,Hassan Brown,male,21,6.2,49,75,A,18-Jun-2023
+205,Usman Butt,male,24,6.5 hrs,85,79,C,5-Feb-2023
+206,Olivia Raza,male,,0.2 hrs,68,52,A,26-Mar-2023
+207,Ali Khan,female,20,5.5,45,66,A,3-Apr-2024
+208,Bilal Ahmed,Male,22,1.3,92,64,D,6-Jun-2023
+209,Emma Butt,Female,21,5.2 hrs,96,76,B,14-Apr-2023
+210,Maryam Sheikh,female,25,3.8,62,68,B,1-Jun-2023
+211,Ali Farooq,female,,6.1,50,79,A,25-Apr-2024
+212,Olivia Farooq,female,19,7.3 hrs,84,93,B,27-Aug-2024
+213,Emma Brown,Female,17,0.2 hrs,61,43,B,26-Jun-2023
+214,Ali Smith,female,19,7.7 hrs,100,100,C,5-Mar-2024
+215,Maryam Brown,female,22,1.8,51,59,B,24-Jan-2024
+216,Sana Ali,Female,17,5.1 hrs,71,82,C,6-Nov-2023
+217,Amna Chaudhry,Female,22,5.5 hrs,90,75,D,6-Jul-2024
+218,Ahmed Jones,Female,25,1.3 hrs,,55,A,3-Jun-2023
+219,Ahmed Smith,M,18,2.7,97,63,B,20-Jul-2023
+220,Sara Ahmed,F,22,5.3 hrs,,72,B,2-Jun-2023
+110,Usman Ali,m,23,0.3,62,49,A,3-Nov-2024
+23,Ethan Wilson,male,23,4.4,77,,C,26-Jan-2024
+76,Noor Taylor,male,19,0.9,,55,C,1-Mar-2024
+211,Ali Farooq,female,,6.1,50,79,A,25-Apr-2024
+170,Amna Farooq,M,25,6.2,62,82,D,25-Jun-2024
+161,Sara Ahmed,f,23,7.8 hrs,80,100,C,18-Jul-2024
+154,Usman Smith,m,22,1.5,81,62,A,27-Nov-2023
+123,Sara Khan,m,21,2.3 hrs,46,63,D,12-Jan-2024
+52,Noor Sheikh,male,20,7.3,,86,F,10-Aug-2023
+25,Adam Farooq,Female,22,2.1,46,45,B,27-Aug-2024
+7,Maryam Brown,F,19,6.0 hrs,77,77,F,16-Feb-2023
+53,Usman Wilson,m,21,3.5,96,73,A,8-Nov-2023
